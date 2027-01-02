@@ -8,4 +8,4 @@
 
 You are done with this GitHub page. All of your team's work happens on the course site.
 
-If your team's site does not open, tell your instructor which GitHub username you used.
+If your team's site does not open, tell Prof. Kim which GitHub username you used.
